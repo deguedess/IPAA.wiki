@@ -2,6 +2,8 @@ Welcome to the IPAA wiki!
 
 Definições Gerais:
 
-Motivos
-Motivo 1 =  Recomendação
-Motivo 2 =  Escolha pessoal
+### Motivos
+1. Recomendação
+2. Escolha Pessoal
+
+
